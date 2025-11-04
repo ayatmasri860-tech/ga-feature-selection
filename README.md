@@ -301,7 +301,7 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 - Ayat Al masri - Alaa Eissa 
 - Mokdam Alan - Helalah Tarboush 
-- Saif Al deen Al kaisar - Jamal Hosainah
+- Saif Al deen Al kaseer - Jamal Hosaino
 - Mahmod Al saleh - Rama Shandoubah
 
 ## 🙏 Acknowledgments
@@ -326,5 +326,6 @@ For questions or support, please open an issue on GitHub.
 - [ ] Cloud deployment options
 
 ---
+
 
 **Happy Feature Selecting! 🧬**
